@@ -1,0 +1,155 @@
+/* ================= GLOBAL TEXT ================= */
+
+html, body, [class*="css"]  {
+    font-family: "Times New Roman", Times, serif !important;
+    color: white !important;   /* Everything white by default */
+}
+/* ===== FIX MATERIAL ICONS ===== */
+
+.material-icons,
+[class*="material-icons"],
+span.material-icons {
+    font-family: 'Material Icons' !important;
+}
+button[data-testid="collapsedControl"] span {
+    display: none !important;
+}
+
+button[data-testid="collapsedControl"]::after {
+    content: "<<";
+    font-size: 22px;
+    color: white;
+}
+
+/* ===== FORCE TIMES NEW ROMAN EVERYWHERE ===== */
+
+html, body {
+    font-family: "Times New Roman", Times, serif !important;
+}
+
+/* Main app */
+.stApp {
+    font-family: "Times New Roman", Times, serif !important;
+}
+
+/* All text elements */
+div, p, span, label, h1, h2, h3, h4, h5, h6, button {
+    font-family: "Times New Roman", Times, serif !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] * {
+    font-family: "Times New Roman", Times, serif !important;
+}
+
+/* ================= BACKGROUND ================= */
+
+.stApp {
+    background-image: url("https://i.pinimg.com/736x/23/b3/e8/23b3e815802f1c6547122373eb9b0514.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.stApp::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 15, 30, 0.85);
+    z-index: -1;
+}
+
+/* ================= SIDEBAR ================= */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0f172a, #1e293b);
+}
+
+section[data-testid="stSidebar"] * {
+    color: white !important;
+    font-weight: bold !important;
+}
+
+/* ================= HEADINGS & LABELS ================= */
+
+h1, h2, h3, h4, h5, label, p, span {
+    color: white !important;
+}
+
+/* ================= BUTTONS ================= */
+
+.stButton > button {
+    background-color: #2563eb !important;
+    color: white !important;
+    border-radius: 12px !important;
+    padding: 10px 25px !important;
+    font-weight: bold !important;
+    border: none !important;
+}
+
+.stButton > button:hover {
+    background-color: #1d4ed8 !important;
+}
+
+/* ================= INPUT BOX ================= */
+
+div[data-baseweb="input"] input {
+    background-color: #1e293b !important;
+    border: 2px solid #3b82f6 !important;
+    border-radius: 10px !important;
+    color: white !important;
+}
+
+/* ================= SELECT BOX (CLOSED DROPDOWN BUTTON) ================= */
+
+div[data-baseweb="select"] > div {
+    background-color: #ffffff !important;   /* White background */
+    border: 2px solid #3b82f6 !important;
+    border-radius: 10px !important;
+}
+
+/* Text inside closed select */
+div[data-baseweb="select"] span {
+    color: black !important;   /* BLACK TEXT ONLY HERE */
+}
+
+/* ================= DROPDOWN MENU (OPEN STATE) ================= */
+
+div[role="listbox"] {
+    background-color: #ffffff !important;   /* White background */
+}
+
+/* Each option */
+div[role="option"] {
+    background-color: #ffffff !important;
+}
+
+/* Text inside options */
+div[role="option"] span {
+    color: black !important;   /* BLACK TEXT ONLY HERE */
+}
+
+/* Hover */
+div[role="option"]:hover {
+    background-color: #e5e7eb !important;
+}
+
+/* ================= SLIDER ================= */
+
+div[data-testid="stSlider"] span {
+    color: white !important;
+}
+
+/* ================= METRIC ================= */
+
+[data-testid="stMetric"] {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 18px;
+    border-radius: 14px;
+}
+
+/* ================= PROGRESS BAR ================= */
+
+div[data-testid="stProgress"] > div > div > div {
+    background: linear-gradient(90deg, #2563eb, #60a5fa) !important;
+}
